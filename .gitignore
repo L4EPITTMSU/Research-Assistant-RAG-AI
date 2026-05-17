@@ -1,0 +1,13 @@
+ollama_bin/
+ollama_models/
+hf_cache/
+node_modules/
+rag_db/
+pdfs/
+reviews/
+logs/
+ingested_registry.json
+__pycache__/
+*.pyc
+.env
+package-lock.json

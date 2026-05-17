@@ -1,0 +1,9 @@
+{
+  "name": "research-assistant-ai",
+  "version": "1.0.0",
+  "description": "RAG research tool",
+  "private": true,
+  "dependencies": {
+    "docx": "^9.6.1"
+  }
+}
