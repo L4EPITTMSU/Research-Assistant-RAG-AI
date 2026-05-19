@@ -39,8 +39,8 @@ bash setup.sh
 ### Step 1 — Get a GPU node
 
 ```bash
-srun --partition=ai --account=rcac-ai --gres=gpu:1 \
-     --cpus-per-task=8 --time=04:00:00 --pty bash
+salloc --partition=ai --account=<> --gres=gpu:<number of GPUs> \
+     --cpus-per-task=<number of cpus/task> --time=<HH:MM:SS>
 ```
 
 ### Step 2 — Start everything with one command
@@ -95,11 +95,11 @@ python summarize.py --status  # check progress
 
 | Tab | What it does |
 |-----|-------------|
-| 💬 Chat | Ask questions, get cited answers from your papers |
-| 📄 Summarize | Upload or pick a PDF → structured 5-section summary |
-| 📝 Literature Review | Generate a full academic review → download as Word doc |
-| 📚 Papers | Browse all indexed papers, filter by source |
-| 📊 Stats | Knowledge base stats, Ollama status |
+|  Chat | Ask questions, get cited answers from your papers |
+|  Summarize | Upload or pick a PDF → structured 5-section summary |
+|  Literature Review | Generate a full academic review → download as Word doc |
+|  Papers | Browse all indexed papers, filter by source |
+|  Stats | Knowledge base stats, Ollama status |
 
 ---
 
