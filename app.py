@@ -2,11 +2,11 @@
 app.py — Research Assistant AI
 ================================
 Streamlit dashboard with five tabs:
-  1. 💬 Chat            — ask questions, get cited answers
-  2. 📄 Summarize       — structured summary of any paper
-  3. 📝 Literature Review — generate full academic review → Word doc
-  4. 📚 Papers          — browse indexed library
-  5. 📊 Stats           — knowledge base statistics
+  1.  Chat            — ask questions, get cited answers
+  2.  Summarize       — structured summary of any paper
+  3.  Literature Review — generate full academic review → Word doc
+  4.  Papers          — browse indexed library
+  5.  Stats           — knowledge base statistics
 
 Start with:  source start.sh
 """
