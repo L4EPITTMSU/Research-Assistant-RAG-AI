@@ -159,9 +159,8 @@ Free to use, modify, and adapt for academic and institutional purposes.
 ## Citation
 
 If you use this tool in your research, please cite:
-@inproceedings{libyanrag2025,
-title     = {Practical and Responsible Retrieval-Augmented AI for
-Academic Discovery: A Framework for Libyan Higher Education},
+@inproceedings{<>,
+title     = {<>},
 author    = {Author Names},
 booktitle = {Conference Name},
 year      = {2025},
